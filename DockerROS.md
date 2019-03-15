@@ -18,6 +18,7 @@ $ cd <working directory>
 $ git clone https://github.com/rosmed/docker-ros-igtl
 $ cd docker-ros-igtl
 $ docker build -t docker-ros-igtl .
+~~~~
 
 Running Docker image
 ---------------------

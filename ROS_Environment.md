@@ -31,6 +31,12 @@ $ docker run -it --rm -p 6080:80 -p 28944:18944 rosmed/docker-ros-igtl
 
 In this example, the HTTP port (port 80) and the OpenIGTLink port (port 18944) on the docker container are mapped to ports 6080 and 28944 on the host computer respectively. The '--rm' option will remove the container upon termination.
 
+To access the desktop, open a web browser (compatible with HTML5) on the same computer, and type the following address in the address bar:
+~~~~
+http://localhost:6080
+~~~~
+If the Docker image container is successfully running, the browser should show the desktop screen.
+
 This docker image includes all the software required for the tutorial. Please skip the following two steps ("Building OpenIGTLink" and "Installing ROS-IGTL-Bridge").
 
 Building OpenIGTLink

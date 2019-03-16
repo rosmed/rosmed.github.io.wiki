@@ -7,7 +7,14 @@ The base Docker image (vnc-ros-kinetic-full) developed by Christian Henkel was d
 - ROS Kinetic
 - HTML5 VNC Server
 
-The Docker image was extended to include ROS-Industrial, OpenIGTLink, and ROS-IGTL-Bridge. The Dockerfile is available at [GitHub](https://github.com/rosmed/docker-ros-igtl) and its image is distributed at [Docker Hub](https://cloud.docker.com/u/rosmed/repository/docker/rosmed/docker-ros-igtl).
+Our Docker image contains the following additional packages:
+- ROS-Industrial
+- ROS Universal Robot package
+- ROS MoveIt! package
+- OpenIGTLink
+- ROS-IGTL-Bridge
+
+Our Dockerfile is available at [GitHub](https://github.com/rosmed/docker-ros-igtl) and its image is distributed at [Docker Hub](https://cloud.docker.com/u/rosmed/repository/docker/rosmed/docker-ros-igtl).
 
 Building Docker Image (Not needed)
 ----------------------------------

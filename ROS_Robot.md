@@ -9,4 +9,16 @@ We will copy two ROS packages into the katkin workspace:
 
 ~~~~
 $ cd /root/catkin_ws/src
-$ git clone h
+$ git clone https://github.com/rosmed/ismr19_description
+$ git clone https://github.com/rosmed/ismr19_moveit
+~~~~
+and run catkin_make
+~~~~
+$ cd ..
+$ catkin_make
+~~~~
+
+
+
+
+

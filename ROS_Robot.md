@@ -16,6 +16,7 @@ and run catkin_make
 ~~~~
 $ cd ..
 $ catkin_make
+$ source build/setup.bash
 ~~~~
 
 

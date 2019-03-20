@@ -1,7 +1,4 @@
-Setting up a universal robot arm on ROS
-=======================================
-
-Obtain ROS packages
+Installing ROS packages
 ========================
 (You may skip this step, if you set up the ROS environment using the Docker image provided in this tutorial.)
 
@@ -12,16 +9,23 @@ $ cd /root/catkin_ws/src
 $ git clone https://github.com/rosmed/ismr19_description
 $ git clone https://github.com/rosmed/ismr19_moveit
 ~~~~
-Additionally, we also copy a ROS node that streams the transformations of the robot link to 3D Slicer via ROS-IGTL-Bridge
-
-
-
-and run catkin_make
+Additionally, we also copy a ROS node that streams the transformations of the robot link to 3D Slicer via ROS-IGTL-Bridge. 
+~~~~
+$ cd /root/catkin_ws/src
+$ git clone https://github.com/tokjun/ros_bx_robot_bridge
+~~~~
+Then, run catkin_make
 ~~~~
 $ cd ..
 $ catkin_make
 $ source build/setup.bash
 ~~~~
+
+Launching the ROS packages
+==========================
+We launch the universal robot with a custom needle hodler on rviz using the following command:
+~~~~
+$ roslunch 
 
 
 

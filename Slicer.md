@@ -13,11 +13,20 @@ After restarting the 3D Slicer, you should see plug-in modules for those extensi
 Testing Communication with ROS using ROS-IGTL-Bridge
 ==================================================
 
-First, we launch the ROS-IGTL-Bridge. Open a terminal on the Linux (with ROS), and run the following commands:
+First, we launch a roscore from a terminal on the Linux (with ROS):
+~~~~
+$ roscore
+~~~~
+
+Then we launch the ROS-IGTL-Bridge. Open another terminal, and run the following commands:
 ~~~~
 $ cd ~/catkin_ws
 $ source devel/setup.bash
 $ roslaunch ros_igtl_bridge bridge.launch
+..
+[ROS-IGTL-Bridge] Please type <1> or <2> to run node as OpenIGTLink client or server
+1 : Server
+2 : Client
 ~~~~
 The terminal will prompt to choose the type (Server or Client) followed by the host information (the port number for both cases, and IP if the bridge is launched as a server). In this tutorial, we will run the bridge as a server and use port 18944. It is also possible to edit the launch files and set your IP & Port in the file. Run the node as server or client by adjusting the parameter RIB_type. Open the file and uncomment the lines:
 
@@ -43,7 +52,9 @@ $ cd ~/catkin_ws
 $ source devel/setup.bash
 $ roslaunch ros_igtl_bridge test.launch  
 ~~~~
-The test node sends a "ROS_IGTL_Test_Transform" with random translation, a random "ROS_IGTL_Test_Point", a random "ROS_IGTL_Test_Pointcloud" including 20 points, a "ROS_IGTL_Test_String" and a "ROS_IGTL_Test_PolyData". Those data will show up on 3D Slicer.
+The test node sends a "ROS_IGTL_Test_Transform" with random translation, a random "ROS_IGTL_Test_Point", a random "ROS_IGTL_Test_Pointcloud" including 20 points, a "ROS_IGTL_Test_String" and a "ROS_IGTL_Test_PolyData". You can confirm them from "I/O Configuration" in the OpenIGTLinkIF module. (Make sure to unfold "Scene"->"IGTLConnector1"->"IN").
+
+Those data will show up on 3D Slicer.
 
 After confirming that the bridge is working, disconnect 3D Slicer by unchecking the "Active" checkbox. Once the connection status becomes "OFF" on 3D Slicer, stop the bridge and test nodes by pressing Ctrl-C on the terminals.
 

@@ -18,7 +18,7 @@ Then, run catkin_make
 ~~~~
 $ cd ..
 $ catkin_make
-$ source build/setup.bash
+$ source devel/setup.bash
 ~~~~
 
 Launching the ROS packages

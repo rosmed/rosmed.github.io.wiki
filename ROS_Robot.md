@@ -12,6 +12,10 @@ $ cd /root/catkin_ws/src
 $ git clone https://github.com/rosmed/ismr19_description
 $ git clone https://github.com/rosmed/ismr19_moveit
 ~~~~
+Additionally, we also copy a ROS node that streams the transformations of the robot link to 3D Slicer via ROS-IGTL-Bridge
+
+
+
 and run catkin_make
 ~~~~
 $ cd ..

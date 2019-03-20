@@ -97,6 +97,6 @@ $ <!--param name="RIB_type" value="client" type="str"/-->
 
 The node can be run as server or client. If you executed the test procedure, the node will send a "ROS_IGTL_Test_Transform" with random translation, a random "ROS_IGTL_Test_Point", a random "ROS_IGTL_Test_Pointcloud" including 20 points, a "ROS_IGTL_Test_String" and a "ROS_IGTL_Test_PolyData", which is a rendered model of the 3D Slicer MRHead sample data. Any data received from 3D Slicer is published to a ROS topic by the bridge node and displayed by the test node.
 
-After confirming that the bridge is working, stop the bridge and test nodes by pressing Ctrl-C on the terminals.
+After confirming that the bridge is working, disconnect 3D Slicer by unchecking the "Active" checkbox. Once the connection status becomes "OFF" on 3D Slicer, stop the bridge and test nodes by pressing Ctrl-C on the terminals.
 
 

@@ -19,20 +19,7 @@ $ cd ~/catkin_ws
 $ source devel/setup.bash
 $ roslaunch ros_igtl_bridge bridge.launch
 ~~~~
-
-Open 3D Slicer (if has not been opened yet), and open the OpenIGTLinkIF module (Modules menu-> "IGT" -> "OpenIGTLinkIF"). Then create a new node by clicking the "+" button under the "Connectors" list, and configure it from the "Properties" section as follows:
-- Name: "IGTLConnector" (default)
-- Type: "Client" (default)
-- Status: Leave unchecked (default)
-- MRMLNodeAlgorithm: Leave unchecked
-- Hostname: localhost (if Docker is used) or the IP of the ROS machine (for non-Docker environment)
-- Port: 28944 (if Docker is used with "-p 28944:18944" option) or 18944 (default for non-Docker environment
-
-
-~~~~
-$ roslaunch ros_igtl_bridge test.launch  
-~~~~
-It is possible to edit the launch files and set your IP & Port in the file. Run the node as server or client by adjusting the parameter RIB_type. Open the file and uncomment the lines:
+The terminal will prompt to choose the type (Server or Client) followed by the host information (the port number for both cases, and IP if the bridge is launched as a server). In this tutorial, we will run the bridge as a server and use port 18944. It is also possible to edit the launch files and set your IP & Port in the file. Run the node as server or client by adjusting the parameter RIB_type. Open the file and uncomment the lines:
 
 ~~~~
 $ <!--param name="RIB_server_ip" value="111.111.111.111" type="str"/-->
@@ -40,7 +27,18 @@ $ <!--param name="RIB_port" value="18944" type="int"/-->
 $ <!--param name="RIB_type" value="client" type="str"/-->
 ~~~~
 
-The node can be run as server or client. If you executed the test procedure, the node will send a "ROS_IGTL_Test_Transform" with random translation, a random "ROS_IGTL_Test_Point", a random "ROS_IGTL_Test_Pointcloud" including 20 points, a "ROS_IGTL_Test_String" and a "ROS_IGTL_Test_PolyData", which is a rendered model of the 3D Slicer MRHead sample data. Any data received from 3D Slicer is published to a ROS topic by the bridge node and displayed by the test node.
+Once the bridge becomes ready, open 3D Slicer (if has not been opened yet), and open the OpenIGTLinkIF module (Modules menu-> "IGT" -> "OpenIGTLinkIF"). Then create a new node by clicking the "+" button under the "Connectors" list, and configure it from the "Properties" section as follows:
+- Name: "IGTLConnector" (default)
+- Type: "Client" (default)
+- Status: Leave unchecked (default)
+- MRMLNodeAlgorithm: Leave unchecked
+- Hostname: localhost (if Docker is used) or the IP of the ROS machine (for non-Docker environment)
+- Port: 28944 (if Docker is used with "-p 28944:18944" option) or 18944 (default for non-Docker environment
+
+~~~~
+$ roslaunch ros_igtl_bridge test.launch  
+~~~~
+If you executed the test procedure, the node will send a "ROS_IGTL_Test_Transform" with random translation, a random "ROS_IGTL_Test_Point", a random "ROS_IGTL_Test_Pointcloud" including 20 points, a "ROS_IGTL_Test_String" and a "ROS_IGTL_Test_PolyData", which is a rendered model of the 3D Slicer MRHead sample data. Any data received from 3D Slicer is published to a ROS topic by the bridge node and displayed by the test node.
 
 After confirming that the bridge is working, disconnect 3D Slicer by unchecking the "Active" checkbox. Once the connection status becomes "OFF" on 3D Slicer, stop the bridge and test nodes by pressing Ctrl-C on the terminals.
 

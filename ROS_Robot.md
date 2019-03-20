@@ -23,10 +23,12 @@ $ source devel/setup.bash
 
 Launching the ROS packages
 ==========================
-<font color="red> The following steps will be revised </font>
+!! The following steps will be revised -- not sure if we will use demo.launch !!
+
 We launch the universal robot with a custom needle hodler on rviz using the following command:
 ~~~~
-$ roslunch 
+$ roslunch ismr19_moveit demo.launch
+~~~~
 
 
 

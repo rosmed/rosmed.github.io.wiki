@@ -35,10 +35,15 @@ Once the bridge becomes ready, open 3D Slicer (if has not been opened yet), and 
 - Hostname: localhost (if Docker is used) or the IP of the ROS machine (for non-Docker environment)
 - Port: 28944 (if Docker is used with "-p 28944:18944" option) or 18944 (default for non-Docker environment
 
+After configuring the connector, click the "Active" checkbox. If the 3D Slicer is successfully connected to ROS-IGTL-Bridge, the status field on the connector list of the OpenIGTLinkIF will show "ON."
+
+Open a new terminal on the Linux (with ROS), and run the following commands:
 ~~~~
+$ cd ~/catkin_ws
+$ source devel/setup.bash
 $ roslaunch ros_igtl_bridge test.launch  
 ~~~~
-If you executed the test procedure, the node will send a "ROS_IGTL_Test_Transform" with random translation, a random "ROS_IGTL_Test_Point", a random "ROS_IGTL_Test_Pointcloud" including 20 points, a "ROS_IGTL_Test_String" and a "ROS_IGTL_Test_PolyData", which is a rendered model of the 3D Slicer MRHead sample data. Any data received from 3D Slicer is published to a ROS topic by the bridge node and displayed by the test node.
+The test node sends a "ROS_IGTL_Test_Transform" with random translation, a random "ROS_IGTL_Test_Point", a random "ROS_IGTL_Test_Pointcloud" including 20 points, a "ROS_IGTL_Test_String" and a "ROS_IGTL_Test_PolyData". Those data will show up on 3D Slicer.
 
 After confirming that the bridge is working, disconnect 3D Slicer by unchecking the "Active" checkbox. Once the connection status becomes "OFF" on 3D Slicer, stop the bridge and test nodes by pressing Ctrl-C on the terminals.
 

@@ -8,11 +8,10 @@ In this tutorial, we will use 3D Slicer version 4.8.1 Binaries are available fro
 
 **Note for Mac users:** If the system pops up a message window "Slicer.app can't be opened because it is from an unidentified developer" when 3D Slicer is launched for the first time, please start the Slicer application by clicking the icon with right mouse button (or click with a Ctrl key) and select "Open" from the pull down menu. Then you will be prompted to confirm that you are opening the application. Slicer will be launched once "Open" button is clicked.
 
-While the latest version of 3D Slicer is 4.10.1 (as of March 2019), it still has a few issues with transfering points and polydata to and from ROS-IGTL-Bridge.  
+We will not use the latest version of 3D Slicer (4.10.1 as of March 2019) in this tutorial, as it still has a few issues with transferring points and polydata to and from ROS-IGTL-Bridge.  
 
-After installing and launching 3D Slicer, open the Extension Manager ("View" -> "Extension Manager"), and install the following extensions:
+After installing and launching 3D Slicer, open the Extension Manager ("View" -> "Extension Manager"), and install the following extension:
 
-- SlicerOpenIGTLink
 - SlicerIGT
 
 After restarting the 3D Slicer, you should see plug-in modules for those extensions under "IGT" section of the modules menu.

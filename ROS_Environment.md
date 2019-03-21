@@ -5,8 +5,8 @@ Prerequisite
 ------------
 In this tutorial, we will use ROS Kinetic, which supports Wily (Ubuntu 15.10), Xenial (Ubuntu 16.04) and Jessie (Debian 8) for Debian. See [Installation page](http://wiki.ros.org/kinetic/Installation/Ubuntu) for detail.
 
-Installing ROS on Native Linux Machine
---------------------------------------
+[Option 1] Installing ROS on Dedicated ROS Computer
+---------------------------------------------------
 Please follow [Installation page](http://wiki.ros.org/kinetic/Installation/Ubuntu).
 
 Then we install additional packages, including ROS-Industrial, MoveIt!, Universal Robot, and libvtk6-dev. From the terminal,
@@ -20,8 +20,8 @@ $ sudo apt-get install -y ros-kinetic-moveit
 $ sudo apt-get install libvtk6-dev
 ~~~~
 
-Installing ROS using Docker
----------------------------
+[Option 2] Installing ROS using Docker
+---------------------------------------
 [Docker](https://www.docker.com/) must be installed prior to the installation. To install the Docker image for the tutorial, open the terminal and run the following command:
 
 ~~~~

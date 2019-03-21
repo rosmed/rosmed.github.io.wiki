@@ -2,8 +2,7 @@ Installing ROS packages
 ========================
 (You may skip this step, if you set up the ROS environment using the Docker image provided in this tutorial.)
 
-We will copy two ROS packages into the katkin workspace:
-
+On the ROS computer, we open a terminal and copy two ROS packages into the katkin workspace:
 ~~~~
 $ cd /root/catkin_ws/src
 $ git clone https://github.com/rosmed/ismr19_description

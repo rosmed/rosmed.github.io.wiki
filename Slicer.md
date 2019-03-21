@@ -14,7 +14,7 @@ After installing and launching 3D Slicer, open the Extension Manager ("View" -> 
 
 - **SlicerIGT**
 
-After restarting the 3D Slicer, you should see plug-in modules for those extensions under "IGT" section of the modules menu.
+After restarting the 3D Slicer, you should see plug-in modules included in the extension under "IGT" section of the modules menu.
 
 Testing Communication with ROS using ROS-IGTL-Bridge
 ==================================================

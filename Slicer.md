@@ -3,7 +3,7 @@ Installing 3D Slicer and Extensions
 
 In this tutorial, we will use 3D Slicer version 4.8.1 Binaries are available from the following links:
 - [Slicer 4.8.1 for Linux (Intel 64-bit)](http://slicer.kitware.com/midas3/download/item/330417/Slicer-4.8.1-linux-amd64.tar.gz)
-- [Slicer 4.8.1 for macOS (Intel)](http://slicer.kitware.com/midas3/download/item/330418/Slicer-4.8.1-macosx-amd64.dmg)
+- [Slicer 4.8.1 for macOS (Intel 64-bit)](http://slicer.kitware.com/midas3/download/item/330418/Slicer-4.8.1-macosx-amd64.dmg)
 - [Slicer 4.8.1 for Windows (Intel 64-bit)](http://slicer.kitware.com/midas3/download/item/329467/Slicer-4.8.1-win-amd64.exe)
 
 **Note for Mac users:** If the system pops up a window warning that "Slicer.app can't be opened because it is from an unidentified developer" when 3D Slicer is launched for the first time, please start the Slicer application by clicking the icon with right mouse button (or click with a Ctrl key) and select "Open" from the pull down menu. Then you will be prompted to confirm that you are opening the application. Slicer will be launched once "Open" button is clicked.

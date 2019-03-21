@@ -35,6 +35,42 @@ Archive:  SlicerScene-ISMR19.zip
 ~~~~
 Please note that the STL format does not contain the unit information. while the files should be loaded on 3D Slicer with the proper scale, they might not work on other environments. 
 
-Once all files are extracted, we load the scene from 3D Slicer. Open the "Add Data" dialog box ("File"->"Add Data"), click "Choose File(s) to Add" button, choose "Scene-ISMR19.mrml" from the "Open" dialog box, and click "Open". The file name should appear on the "Choose File(s) to Add" dialog box. After clicking "OK", the 3D Slicer starts loading the files into the scene. 
+Once all files are extracted, we load the scene from 3D Slicer as follows:
+- Open the "Add Data" dialog box ("File"->"Add Data").
+- Click "Choose File(s) to Add" button.
+- Choose "Scene-ISMR19.mrml" from the "Open" dialog box.
+- Click "Open". 
+The file name should appear on the "Choose File(s) to Add" dialog box. After clicking "OK", the 3D Slicer starts loading the files into the scene. 
 
 If the files are loaded successfully, you should be able to see the MR images on the red/yellow/green viewers, and the models of the skull and the robot on the 3D viewer. The location of the skull with respect to the robot is not realistic, but it is because they are not registered (or calibrated) yet. We will register them later in the tutorial.
+
+Planning Needle Placement
+=========================
+We plan a needle placement trajectory by defining 1) a target point and 2) an needle entry point on the skin.
+
+First, we make the sections of the skull model visible on the 3-axis planes as follows:
+- Open the "Models" module ("Modules" menu -> "Models")
+- Choose "SkullDrilled1_mm from the list of the models.
+- In the "Slice Display" frame, check "Visible".
+Now you should see the sections of the skull model overlaid on the MR images.
+
+To define the entry and target points:
+- Click the "create-and-place fiducial" button in the toolbar.
+- Click the center of the tumor as the target point. (Fiducial "F-1" should appear on the MR image)
+- Click the center of the hole on the skull as the entry point. (Fiducial "F-2" should appear on the MR image)
+- Open "Markups" module from the modules menu.
+- Pull down the List menu, and choose "Rename current MarkupsFiducials".
+- On the pop-up window, type in "Plan" (case-sensitive) as a new name, and click "OK".
+- Change the names of the points from "F-1" and "F-2" to "Target" and "Entry", by clicking the names (i.e. "F-1" and "F-2") and type in the new names. The names are case-sensitive as they will be transferred to ROS and used to identify the points.
+
+
+
+
+
+
+
+
+
+
+
+

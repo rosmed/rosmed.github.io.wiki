@@ -1,9 +1,14 @@
 Installing 3D Slicer and Extensions
 ===================================
 
-The latest version of 3D Slicer (4.10.1 as of March 2019) is available at [3D Slicer download page](https://download.slicer.org/). Download a binary file for your environment (e.g. Windows, Mac, Linux) and install on the system. 
+In this tutorial, we will use 3D Slicer version 4.8.1 Binaries are available from the following links:
+- [Slicer 4.8.1 for Linux (Intel 64-bit)](http://slicer.kitware.com/midas3/download/item/330417/Slicer-4.8.1-linux-amd64.tar.gz)
+- [Slicer 4.8.1 for macOS (Intel)](http://slicer.kitware.com/midas3/download/item/330418/Slicer-4.8.1-macosx-amd64.dmg)
+- [Slicer 4.8.1 for Windows (Intel 64-bit)](http://slicer.kitware.com/midas3/download/item/329467/Slicer-4.8.1-win-amd64.exe)
 
-After launching the software, open the Extension Manager ("View" -> "Extension Manager"), and install the following extensions:
+While the latest version of 3D Slicer is 4.10.1 (as of March 2019), it still has a few issues with transfering points and polydata to and from ROS-IGTL-Bridge.  
+
+After installing and launching 3D Slicer, open the Extension Manager ("View" -> "Extension Manager"), and install the following extensions:
 
 - SlicerOpenIGTLink
 - SlicerIGT

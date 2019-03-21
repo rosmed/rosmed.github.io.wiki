@@ -9,6 +9,7 @@ In this tutorial, we will use ROS Kinetic, which supports Wily (Ubuntu 15.10), X
 ---------------------------------------------------
 Please follow [Installation page](http://wiki.ros.org/kinetic/Installation/Ubuntu).
 
+### Installing ROS Kinetic
 Then we install additional packages, including ROS-Industrial, MoveIt!, Universal Robot, and libvtk6-dev. From the terminal,
 ~~~~
 $ sudo rosdep update -y
@@ -20,27 +21,8 @@ $ sudo apt-get install -y ros-kinetic-moveit
 $ sudo apt-get install libvtk6-dev
 ~~~~
 
-[Option 2] Installing ROS using Docker
----------------------------------------
-[Docker](https://www.docker.com/) must be installed prior to the installation. To install the Docker image for the tutorial, open the terminal and run the following command:
+### Building OpenIGTLink
 
-~~~~
-$ docker pull docker pull rosmed/docker-ros-igtl
-$ docker run -it --rm -p 6080:80 -p 28944:18944 rosmed/docker-ros-igtl
-~~~~
-
-In this example, the HTTP port (port 80) and the OpenIGTLink port (port 18944) on the docker container are mapped to ports 6080 and 28944 on the host computer respectively. The '--rm' option will remove the container upon termination.
-
-To access the desktop, open a web browser (compatible with HTML5) on the same computer, and type the following address in the address bar:
-~~~~
-http://localhost:6080
-~~~~
-If the Docker image container is successfully running, the browser should show the desktop screen.
-
-This docker image includes all the software required for the tutorial. Please skip the following two steps ("Building OpenIGTLink" and "Installing ROS-IGTL-Bridge").
-
-Building OpenIGTLink
-----------------------
 ROS-IGTL-Bridge depends on the OpenIGTLink library. We install the source files of the libary under ~/igtl/OpenIGTLink and build files under ~/igtl/OpenIGTLink-build
 ~~~~
 $ cd ~
@@ -53,8 +35,8 @@ $ cmake -DBUILD_SHARED_LIBS:BOOL=ON ../OpenIGTLink
 $ make
 ~~~~
 
-Installing ROS-IGTL-Bridge
---------------------------
+### Installing ROS-IGTL-Bridge
+
 First, set up catkin working directory (if it has not been set up):
 ~~~~
 $ mkdir -p ~/catkin_ws/src
@@ -74,4 +56,24 @@ To build the ROS-IGTL-Bridge, run
 $ cd ~/catkin_ws/
 $ catkin_make --cmake-args -DOpenIGTLink_DIR:PATH=<your OpenIGTLink directory>/OpenIGTLink-build
 ~~~~
+
+[Option 2] Installing ROS using Docker
+---------------------------------------
+[Docker](https://www.docker.com/) must be installed prior to the installation. To install the Docker image for the tutorial, open the terminal and run the following command:
+
+~~~~
+$ docker pull docker pull rosmed/docker-ros-igtl
+$ docker run -it --rm -p 6080:80 -p 28944:18944 rosmed/docker-ros-igtl
+~~~~
+
+In this example, the HTTP port (port 80) and the OpenIGTLink port (port 18944) on the docker container are mapped to ports 6080 and 28944 on the host computer respectively. The '--rm' option will remove the container upon termination.
+
+To access the desktop, open a web browser (compatible with HTML5) on the same computer, and type the following address in the address bar:
+~~~~
+http://localhost:6080
+~~~~
+If the Docker image container is successfully running, the browser should show the desktop screen.
+
+This docker image includes all the software required for the tutorial and does not require to install other packages (i.e. OpenIGTLink and ROS-IGTL-Bridge)
+
 

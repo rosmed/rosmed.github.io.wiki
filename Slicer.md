@@ -60,9 +60,9 @@ $ roslaunch ros_igtl_bridge test.launch
 ~~~~
 The test node sends a "ROS_IGTL_Test_Transform" with random translation, a random "ROS_IGTL_Test_Point", a random "ROS_IGTL_Test_Pointcloud" including 20 points, a "ROS_IGTL_Test_String" and a "ROS_IGTL_Test_PolyData". You can confirm them from "I/O Configuration" in the OpenIGTLinkIF module. (Make sure to unfold "Scene"->"IGTLConnector1"->"IN").
 
-Those data will show up on 3D Slicer.
+Those data will show up on 3D Slicer. It may take several seconds to a minute before 3D Slicer shows the surface model of the patient.
 
-After confirming that the bridge is working, disconnect 3D Slicer by unchecking the "Active" checkbox. Once the connection status becomes "OFF" on 3D Slicer, stop the bridge and test nodes by pressing Ctrl-C on the terminals.
+After confirming that the bridge is working, disconnect 3D Slicer by unchecking the "Active" checkbox. Once the connection status becomes "OFF" on 3D Slicer, stop the bridge and test nodes by pressing Ctrl-C on the terminals. Close the scene on 3D Slicer ("File"->"Close Scene") or close the 3D Slicer application.
 
 
 

@@ -45,7 +45,7 @@ We will load the surface model of the patient. First, we download the model:
 $ cd ~
 $ mkdir models
 $ cd models
-$ wget -O Skull.stl http://bit.ly/2ULq3wd
+$ wget -O ismr19.scene https://bit.ly/2OpSdKM
 ~~~~
 
 From rviz, open the "Scene Objects" tab in the "MotionPlanning" frame, click the "Import File" button in the "Current Scene Objects" section, choose the downloaded file ("Skull.stl") in the "Import Object" dialog box, and click the "Open" button. The model of the skull appears on the 3D viewer. 

@@ -18,6 +18,7 @@ $ sudo apt-get dist-upgrade -y
 $ sudo apt-get install -y ros-kinetic-industrial-core
 $ sudo apt-get install -y ros-kinetic-universal-robot
 $ sudo apt-get install -y ros-kinetic-moveit
+$ sudo apt-get install -y ros-kinetic-moveit-visual-tools
 $ sudo apt-get install libvtk6-dev
 ~~~~
 

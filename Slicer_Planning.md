@@ -1,6 +1,6 @@
 Loading MR image and model of the patient
 =========================================
-First, download [the Slicer scene for ISMR19](http://bit.ly/2FzfwOl). This scene contains:
+First, download [the Slicer scene for ISMR19](http://bit.ly/2UZ8OaR). This scene contains:
 - Scene description file (Scene-ISMR19.mrml)
 - MR image of the patient (MRI.nrrd)
 - 3D model of the patient (SkullDrilled1.stl)

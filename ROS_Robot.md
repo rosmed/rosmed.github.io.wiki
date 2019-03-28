@@ -48,9 +48,8 @@ $ cd models
 $ wget -O ismr19.scene https://bit.ly/2OpSdKM
 ~~~~
 
-From rviz, open the "Scene Objects" tab in the "MotionPlanning" frame, click the "Import File" button in the "Current Scene Objects" section, choose the downloaded file ("Skull.stl") in the "Import Object" dialog box, and click the "Open" button. The model of the skull appears on the 3D viewer. 
+From rviz, open the "Scene Objects" tab in the "MotionPlanning" frame, click the "Import From Text" button in the low-right area of the "Current Scene Objects" section, choose the downloaded file ("ismr19.scene") in the "Import Scene Geometry" dialog box, and click the "Open" button. The model of the skull appears on the 3D viewer. 
 
-Now you can move and rotate the skull model by dragging the arrows and disks shown around the skull model. Once the skull is placed at the desired location/orientation, click the "Context" tab in the "MotionPlanning" frame.
 
 
 

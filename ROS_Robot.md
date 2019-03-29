@@ -4,20 +4,20 @@ Installing ROS packages
 
 On the ROS computer, we open a terminal and copy two ROS packages into the katkin workspace:
 ~~~~
-$ cd /root/catkin_ws/src
-$ git clone https://github.com/rosmed/ismr19_description
-$ git clone https://github.com/rosmed/ismr19_moveit
+cd /root/catkin_ws/src
+git clone https://github.com/rosmed/ismr19_description
+git clone https://github.com/rosmed/ismr19_moveit
 ~~~~
 Additionally, we also copy IGTL Exporter, which streams the transformations of the robot link to 3D Slicer via ROS-IGTL-Bridge. 
 ~~~~
-$ cd /root/catkin_ws/src
-$ git clone https://github.com/tokjun/ros_bx_robot_bridge
+cd /root/catkin_ws/src
+git clone https://github.com/tokjun/ros_bx_robot_bridge
 ~~~~
 Then, run catkin_make
 ~~~~
-$ cd ..
-$ catkin_make
-$ source devel/setup.bash
+cd ..
+catkin_make
+source devel/setup.bash
 ~~~~
 
 Launching the ROS packages
@@ -26,26 +26,26 @@ Launching the ROS packages
 
 We launch the universal robot with a custom needle hodler on rviz using the following command:
 ~~~~
-$ roslunch ismr19_moveit demo.launch
+roslaunch ismr19_moveit demo.launch
 ~~~~
 
 Launching IGTL Exporter
 =======================
 To launch the IGTL Exporter, open another terminal and run the following command:
 ~~~~
-$ cd catkin_ws
-$ source devel/setup.bash
-$ rosrun bx_robot_bridge igtl_exporter.py
+cd catkin_ws
+source devel/setup.bash
+rosrun bx_robot_bridge igtl_exporter.py
 ~~~~
 
 Loading Patient Model
 =====================
 We will load the surface model of the patient. First, we download the model:
 ~~~~
-$ cd ~
-$ mkdir models
-$ cd models
-$ wget -O ismr19.scene https://bit.ly/2OpSdKM
+cd ~
+mkdir models
+cd models
+wget -O ismr19.scene https://bit.ly/2OpSdKM
 ~~~~
 
 From rviz, open the "Scene Objects" tab in the "MotionPlanning" frame, click the "Import From Text" button in the low-right area of the "Current Scene Objects" section, choose the downloaded file ("ismr19.scene") in the "Import Scene Geometry" dialog box, and click the "Open" button. The model of the skull appears on the 3D viewer. 

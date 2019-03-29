@@ -38,7 +38,11 @@ make
 
 ### Installing ROS-IGTL-Bridge
 
-First, set up catkin working directory (if it has not been set up):
+First, set up catkin working directory (if it has not been set up). We will use the standard ROS workspace "catkin_ws". If you already have an existing one, we recommend you to move it elsewhere for the duration of this tutorial with
+~~~~
+mv ~/catkin_ws ~/catkin_ws_old
+~~~~
+Then, go ahead and create a clean workspace with
 ~~~~
 mkdir -p ~/catkin_ws/src
 cd ~/catkin_ws

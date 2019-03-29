@@ -4,7 +4,7 @@ Installing ROS packages
 
 On the ROS computer, we open a terminal and copy two ROS packages into the katkin workspace:
 ~~~~
-cd /root/catkin_ws/src
+cd ~/catkin_ws/src
 git clone https://github.com/rosmed/ismr19_description
 git clone https://github.com/rosmed/ismr19_moveit
 ~~~~

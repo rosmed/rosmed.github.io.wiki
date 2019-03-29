@@ -21,14 +21,14 @@ Testing Communication with ROS using ROS-IGTL-Bridge
 
 First, we launch a roscore from a terminal on the Linux (with ROS):
 ~~~~
-$ roscore
+roscore
 ~~~~
 
 Then we launch the ROS-IGTL-Bridge. Open another terminal, and run the following commands:
 ~~~~
-$ cd ~/catkin_ws
-$ source devel/setup.bash
-$ roslaunch ros_igtl_bridge bridge.launch
+cd ~/catkin_ws
+source devel/setup.bash
+roslaunch ros_igtl_bridge bridge.launch
 ..
 [ROS-IGTL-Bridge] Please type <1> or <2> to run node as OpenIGTLink client or server
 1 : Server
@@ -54,9 +54,9 @@ After configuring the connector, click the "Active" checkbox. If the 3D Slicer i
 
 Open a new terminal on the Linux (with ROS), and run the following commands:
 ~~~~
-$ cd ~/catkin_ws
-$ source devel/setup.bash
-$ roslaunch ros_igtl_bridge test.launch  
+cd ~/catkin_ws
+source devel/setup.bash
+roslaunch ros_igtl_bridge test.launch  
 ~~~~
 The test node sends a "ROS_IGTL_Test_Transform" with random translation, a random "ROS_IGTL_Test_Point", a random "ROS_IGTL_Test_Pointcloud" including 20 points, a "ROS_IGTL_Test_String" and a "ROS_IGTL_Test_PolyData". You can confirm them from "I/O Configuration" in the OpenIGTLinkIF module. (Make sure to unfold "Scene"->"IGTLConnector1"->"IN").
 

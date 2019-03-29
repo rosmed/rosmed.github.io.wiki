@@ -7,6 +7,7 @@ On the ROS computer, we open a terminal and copy two ROS packages into the katki
 cd ~/catkin_ws/src
 git clone https://github.com/rosmed/ismr19_description
 git clone https://github.com/rosmed/ismr19_moveit
+git clone https://github.com/rosmed/ismr19_control
 ~~~~
 Additionally, we also copy IGTL Exporter, which streams the transformations of the robot link to 3D Slicer via ROS-IGTL-Bridge. 
 ~~~~

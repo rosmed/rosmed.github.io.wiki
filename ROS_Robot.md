@@ -15,7 +15,7 @@ git clone https://github.com/tokjun/ros_bx_robot_bridge
 ~~~~
 Then, run catkin_make
 ~~~~
-cd ..
+cd ~/catkin_ws
 catkin_make
 source devel/setup.bash
 ~~~~

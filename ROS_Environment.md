@@ -63,7 +63,7 @@ $ catkin_make --cmake-args -DOpenIGTLink_DIR:PATH=<your OpenIGTLink directory>/O
 [Docker](https://www.docker.com/) must be installed prior to the installation. To install the Docker image for the tutorial, open the terminal and run the following command:
 
 ~~~~
-$ docker pull docker pull rosmed/docker-ros-igtl
+$ docker pull rosmed/docker-ros-igtl
 $ docker run -it --rm -p 6080:80 -p 28944:18944 rosmed/docker-ros-igtl
 ~~~~
 

@@ -33,7 +33,7 @@ Launching IGTL Exporter
 =======================
 To launch the IGTL Exporter, open another terminal and run the following command:
 ~~~~
-cd catkin_ws
+cd ~/catkin_ws
 source devel/setup.bash
 rosrun bx_robot_bridge igtl_exporter.py
 ~~~~

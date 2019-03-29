@@ -55,7 +55,7 @@ git clone https://github.com/openigtlink/ROS-IGTL-Bridge
 To build the ROS-IGTL-Bridge, run
 ~~~~
 cd ~/catkin_ws/
-catkin_make --cmake-args -DOpenIGTLink_DIR:PATH=<your OpenIGTLink directory>/OpenIGTLink-build
+catkin_make --cmake-args -DOpenIGTLink_DIR:PATH=~/igtl/OpenIGTLink-build
 ~~~~
 
 [Option 2] Installing ROS using Docker

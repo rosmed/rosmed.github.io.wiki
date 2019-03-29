@@ -10,7 +10,7 @@ git clone https://github.com/rosmed/ismr19_moveit
 ~~~~
 Additionally, we also copy IGTL Exporter, which streams the transformations of the robot link to 3D Slicer via ROS-IGTL-Bridge. 
 ~~~~
-cd /root/catkin_ws/src
+cd ~/catkin_ws/src
 git clone https://github.com/tokjun/ros_bx_robot_bridge
 ~~~~
 Then, run catkin_make

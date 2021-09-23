@@ -9,7 +9,7 @@ ROS 2 can be integrated by replacing the base container with [an official ROS 2 
 
 The Docker image will be available at [Docker Hub](https://cloud.docker.com/u/rosmed/repository/docker/rosmed/docker-ros-igtl).
 
-###TODO
+### TODO
 We need to include the following additional packages in the container, as we did in [ISMRM 2019](DockerROS)
 - ROS-Industrial
 - ROS Universal Robot package

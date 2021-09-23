@@ -23,13 +23,13 @@ Building Docker Image (Not needed)
 The Dockerfile repository can be obtained by cloning the repository at GitHub. Please note that '--recursive' option is required to build the image correctly.
 
 ~~~~
-$ git clone --recursive https://github.com/rosmed/docker-ubuntu-vnc-desktop
+$ git clone --recursive https://github.com/rosmed/docker-ubuntu-vnc-desktop-ros2
 ~~~~
 
 To build an image, run the following command:
 ~~~~
-$ cd docker-ubuntu-vnc-desktop
-$ docker build -t rosmed/docker-ubuntu-vnc-desktop .
+$ cd docker-ubuntu-vnc-desktop-ros2
+$ docker build -t rosmed/docker-ubuntu-vnc-desktop-ros2 .
 ~~~~
 
 Running Docker image
@@ -42,7 +42,7 @@ $ docker pull docker pull rosmed/docker-ubuntu-vnc-desktop
 
 To execute the docker image, call the following command:
 ~~~~
-$ docker run -it --rm -p 6080:80 rosmed/docker-ubuntu-vnc-desktop
+$ docker run -it --rm -p 6080:80 rosmed/docker-ubuntu-vnc-desktop-ros2
 ~~~~
 In this example, the web port on the docker container will be mapped to port 6080 on the host computer. The '--rm' option will remove the container upon termination. 
 

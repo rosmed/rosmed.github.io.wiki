@@ -37,7 +37,7 @@ Running Docker image
 
 If you run the image available in the Docker Hub, pull the image using the following command:
 ~~~~
-$ docker pull docker pull rosmed/docker-ubuntu-vnc-desktop
+$ docker pull docker pull rosmed/docker-ubuntu-vnc-desktop-ros2
 ~~~~
 
 To execute the docker image, call the following command:

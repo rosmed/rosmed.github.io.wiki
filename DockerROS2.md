@@ -49,12 +49,32 @@ Running Docker image
 
 If you run the image available in the Docker Hub, pull the image using the following command:
 ~~~~
-$ docker pull rosmed/docker-ubuntu-vnc-desktop-ros2
+$ docker pull rosmed/docker-ubuntu-vnc-desktop-ros2:ismr2021
 ~~~~
 
 To execute the docker image, call the following command:
 ~~~~
-$ docker run -it --rm -p 6080:80 rosmed/docker-ubuntu-vnc-desktop-ros2
+$ docker run -it --rm -p 6080:80 -p 28944:18944 rosmed/docker-ubuntu-vnc-desktop-ros2:2021
 ~~~~
-In this example, the web port on the docker container will be mapped to port 6080 on the host computer. The '--rm' option will remove the container upon termination. 
+
+In this example, the web port on the docker container will be mapped to port 6080 on the host computer. It also maps local (host) port 28944 to the guest OS's port 18944 for OpenIGTLink connections (see below). The '--rm' option will remove the container upon termination. 
+
+Testing OpenIGTLink Connection
+------------------------------
+
+The docker image pulled in the previous section comes with a copy of the OpenIGTLink under `/root/igtl`, and can be used to test communication between an OpenIGTLink server on the guest OS and a client on the host computer. Before testing OpenIGTLink connection, make sure to install 3D Slicer with SlicerOpenIGTLink extension on the host computer.
+
+Once the Docker image is up and running (see the previous section), open an Web brawser and access:
+
+~~~~
+https://localhost:6080
+~~~~
+
+Once a VNC remote desktop environment should appear on the browser window, click the button on the left end of the task bar at the bottom of the desktop to launch a start menu, and open `System Tools` -> `LXTerminal`.
+
+
+
+
+
+
 

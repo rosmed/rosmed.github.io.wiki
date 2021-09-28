@@ -54,7 +54,7 @@ $ docker pull rosmed/docker-ubuntu-vnc-desktop-ros2:ismr2021
 
 To execute the docker image, call the following command:
 ~~~~
-$ docker run -it --rm -p 6080:80 -p 28944:18944 rosmed/docker-ubuntu-vnc-desktop-ros2:2021
+$ docker run -it --rm -p 6080:80 -p 28944:18944 rosmed/docker-ubuntu-vnc-desktop-ros2:ismr2021
 ~~~~
 
 In this example, the web port on the docker container will be mapped to port 6080 on the host computer. It also maps local (host) port 28944 to the guest OS's port 18944 for OpenIGTLink connections (see below). The '--rm' option will remove the container upon termination. 

@@ -70,7 +70,19 @@ Once the Docker image is up and running (see the previous section), open an Web 
 https://localhost:6080
 ~~~~
 
-Once a VNC remote desktop environment should appear on the browser window, click the button on the left end of the task bar at the bottom of the desktop to launch a start menu, and open `System Tools` -> `LXTerminal`.
+Once a VNC remote desktop environment should appear on the browser window, click the button on the left end of the task bar at the bottom of the desktop to launch a start menu, and open `System Tools` -> `LXTerminal`. From the LXTerminal window, type the following commands (the command prompt may look different):
+
+~~~~
+root@1416df32acf1:~# cd igtl/OpenIGTLink-build/bin/
+root@1416df32acf1:~/igtl/OpenIGTLink-build/bin# ./TrackerServer 18944 10
+~~~~
+
+The second command launches a dummy tracking server that waits for a client at TCP port 18944. If the docker is launched with option `-p 28944:18944` as described in the previous section, the port is mapped to TCP port 28944 on the host computer.
+
+From the host computer, open the 3D Slicer and choose OpenIGTLinkIF (from the `Modules:`, choose `IGT` -> `OpenIGTLinkIF`), and create a client connector and set the port to `28944`. Once the connector is activated, you should see random transformation matrices are displayed on the terminal window on the VNC remote desktop environment. You can also confirm the communication from 3D Slicer, by visualizing the transform node.
+
+
+
 
 
 

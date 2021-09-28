@@ -18,18 +18,30 @@ We need to include the following additional packages in the container, as we did
 - ROS-IGTL-Bridge
 
 
-Building Docker Image (Not needed)
-----------------------------------
+Building Docker Image (Not needed for end-users)
+------------------------------------------------
 The Dockerfile repository can be obtained by cloning the repository at GitHub. Please note that '--recursive' option is required to build the image correctly.
 
 ~~~~
 $ git clone --recursive https://github.com/rosmed/docker-ubuntu-vnc-desktop-ros2
 ~~~~
 
-To build an image, run the following command:
+Please note that that we use the `ismr2021` branch for the ISMR 2021 workshop. To swich:
+
 ~~~~
 $ cd docker-ubuntu-vnc-desktop-ros2
-$ docker build -t rosmed/docker-ubuntu-vnc-desktop-ros2 .
+$ git checkout ismr2021
+~~~~
+
+To build an image, run the following command:
+~~~~
+$ docker build -t rosmed/docker-ubuntu-vnc-desktop-ros2:ismr2021 .
+~~~~
+
+To push the image to Docker Hub:
+
+~~~~
+$ docker push rosmed/docker-ubuntu-vnc-desktop-ros2:ismr2021
 ~~~~
 
 Running Docker image
@@ -37,7 +49,7 @@ Running Docker image
 
 If you run the image available in the Docker Hub, pull the image using the following command:
 ~~~~
-$ docker pull docker pull rosmed/docker-ubuntu-vnc-desktop-ros2
+$ docker pull rosmed/docker-ubuntu-vnc-desktop-ros2
 ~~~~
 
 To execute the docker image, call the following command:

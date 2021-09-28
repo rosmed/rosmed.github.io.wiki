@@ -5,22 +5,32 @@ Prerequisite
 ------------
 In this tutorial, we will use ROS Foxy, which supports Ubuntu Linux (Focal Fossa -20.04) 64-bit and Debian Linux (Buster - 10) 64-bit. It also supports other operating systems, but the installation on those operating systems is not as straightforward as on the Linux environment. See [Installation page](https://docs.ros.org/en/foxy/Installation.html) for detail.
 
-[Option 1] Installing ROS on Dedicated ROS Computer
----------------------------------------------------
-Please follow [Installation page](http://wiki.ros.org/kinetic/Installation/Ubuntu).
+[Option 1] Installing ROS using Docker
+---------------------------------------
+[Docker](https://www.docker.com/) must be installed prior to the installation. To install the Docker image for the tutorial, open the terminal and run the following command:
 
-### Installing ROS Kinetic
-Then we install additional packages, including ROS-Industrial, MoveIt!, Universal Robot, and libvtk6-dev. From the terminal,
 ~~~~
-sudo rosdep update -y
-sudo apt-get update -y
-sudo apt-get dist-upgrade -y
-sudo apt-get install -y ros-kinetic-industrial-core
-sudo apt-get install -y ros-kinetic-universal-robot
-sudo apt-get install -y ros-kinetic-moveit
-sudo apt-get install -y ros-kinetic-moveit-visual-tools
-sudo apt-get install libvtk6-dev
+sudo docker pull rosmed/docker-ros2-igtl
+sudo docker run -it --rm -p 6080:80 -p 28944:18944 rosmed/docker-ros-igtl
 ~~~~
+
+In this example, the HTTP port (port 80) and the OpenIGTLink port (port 18944) on the docker container are mapped to ports 6080 and 28944 on the host computer respectively. The '--rm' option will remove the container upon termination.
+
+To access the desktop, open a web browser (compatible with HTML5) on the same computer, and type the following address in the address bar:
+~~~~
+http://localhost:6080
+~~~~
+If the Docker image container is successfully running, the browser should show the desktop screen.
+
+This docker image includes all the software required for the tutorial and does not require installing other packages (i.e. OpenIGTLink and ROS-IGTL-Bridge)
+
+
+[Option 2] Installing ROS on Dedicated ROS Computer
+---------------------------------------------------
+
+### Installing ROS Foxy
+Please follow [Installation page](https://docs.ros.org/en/foxy/Installation.html).
+
 
 ### Building OpenIGTLink
 
@@ -62,21 +72,4 @@ cd ~/catkin_ws/
 catkin_make --cmake-args -DOpenIGTLink_DIR:PATH=~/igtl/OpenIGTLink-build
 ~~~~
 
-[Option 2] Installing ROS using Docker
----------------------------------------
-[Docker](https://www.docker.com/) must be installed prior to the installation. To install the Docker image for the tutorial, open the terminal and run the following command:
 
-~~~~
-sudo docker pull rosmed/docker-ros-igtl
-sudo docker run -it --rm -p 6080:80 -p 28944:18944 rosmed/docker-ros-igtl
-~~~~
-
-In this example, the HTTP port (port 80) and the OpenIGTLink port (port 18944) on the docker container are mapped to ports 6080 and 28944 on the host computer respectively. The '--rm' option will remove the container upon termination.
-
-To access the desktop, open a web browser (compatible with HTML5) on the same computer, and type the following address in the address bar:
-~~~~
-http://localhost:6080
-~~~~
-If the Docker image container is successfully running, the browser should show the desktop screen.
-
-This docker image includes all the software required for the tutorial and does not require to install other packages (i.e. OpenIGTLink and ROS-IGTL-Bridge)

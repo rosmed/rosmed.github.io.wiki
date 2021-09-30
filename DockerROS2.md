@@ -67,7 +67,7 @@ The docker image pulled in the previous section comes with a copy of the OpenIGT
 Once the Docker image is up and running (see the previous section), open an Web brawser and access:
 
 ~~~~
-https://localhost:6080
+http://localhost:6080
 ~~~~
 
 Once a VNC remote desktop environment should appear on the browser window, click the button on the left end of the task bar at the bottom of the desktop to launch a start menu, and open `System Tools` -> `LXTerminal`. From the LXTerminal window, type the following commands (the command prompt may look different):

@@ -9,14 +9,6 @@ ROS 2 can be integrated by replacing the base container with [an official ROS 2 
 
 The Docker image will be available at [Docker Hub](https://cloud.docker.com/u/rosmed/repository/docker/rosmed/docker-ros-igtl).
 
-### TODO
-We need to include the following additional packages in the container, as we did in [ISMRM 2019](DockerROS)
-- ROS-Industrial
-- ROS Universal Robot package
-- ROS MoveIt! package
-- OpenIGTLink
-- ROS-IGTL-Bridge
-
 
 Building Docker Image (Not needed for end-users)
 ------------------------------------------------
@@ -37,6 +29,8 @@ To build an image, run the following command:
 ~~~~
 $ docker build -t rosmed/docker-ubuntu-vnc-desktop-ros2:ismr2021 .
 ~~~~
+
+Please note that the colcon build process in this Docker build may fail due to memory shortage. If it fails, consider increasing the memory size assigned to the Docker image. The current Docker file was tested on macOS Big Sur + Docker Desktop 4.01. Six CPUs, 16GB memory, 1GB swap, and 69.6GB disk image were assigned.
 
 To push the image to Docker Hub:
 

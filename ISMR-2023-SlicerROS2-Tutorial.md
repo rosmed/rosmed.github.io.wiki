@@ -13,4 +13,7 @@
 - Step 4: [Surgical Planning](ISMR2023_Image_Segmentation)
 - Step 5: [Connecting 3D Slicer and ROS](ISMR2023_Image_Segmentation)
 - Step 6: [Registration](ISMR2023_Robot_Image_Registration)
+- Step 7: [Executing the plan in the virtual environment](ISMR2023_Executing_Virtual)
+- Step 8: [Setting up SlicerROS2 with PSM](ISMR2023_Setup_PSM)
+
 

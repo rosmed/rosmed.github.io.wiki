@@ -1,5 +1,3 @@
-#ISMR 2023 SlicerROS2 Tutorial
-
 ## Introduction
 
 ## Goal

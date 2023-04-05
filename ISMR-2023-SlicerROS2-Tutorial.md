@@ -1,7 +1,7 @@
 ## Introduction
 
 ## Goal
-- Understand Slicer Basics
+
 
 ## Tutorial
 - Step 0: [Prerequisite](ISMR2023_Prerequisite)

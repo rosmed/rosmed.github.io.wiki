@@ -22,6 +22,3 @@ One of the following:
 - 16GB+ memory
 
 
-----
-Back to [Tutorial Home](ISMR-2023-SlicerROS2-Tutorial)
-

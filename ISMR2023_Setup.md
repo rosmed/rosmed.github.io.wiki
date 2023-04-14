@@ -1,5 +1,5 @@
 # Download and Run the Docker image (Recommended)
-(The details of the Docker image can be found in [ISMR2023-Docker-Image-Instruction].
+(The details of the Docker image can be found in [this page](ISMR2023-Docker-Image-Instruction).
 
 If you run the image available in the Docker Hub, pull the image using the following command:
 ~~~~

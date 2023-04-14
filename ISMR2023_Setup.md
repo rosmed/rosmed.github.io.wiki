@@ -1,4 +1,4 @@
-# Download and Run the Docker image (Recommended)
+# Option 1: Download and Run the Docker image (Recommended)
 (The details of the Docker image can be found in [this page](ISMR2023-Docker-Image-Instruction).
 
 If you run the image available in the Docker Hub, pull the image using the following command:
@@ -20,7 +20,8 @@ In this example, the web port on the docker container will be mapped to port 608
 
 
 
-# Build the environment
+# Option 2: Build the environment on a Linux machine
+
 
 
 ----

@@ -1,5 +1,23 @@
 # Download and Run the Docker image (Recommended)
 
+If you run the image available in the Docker Hub, pull the image using the following command:
+~~~~
+$ docker pull rosmed/docker-ubuntu-vnc-desktop-slicerros2-lw:ismr2023
+~~~~
+Please note that this Docker image is a lightweight version and only contains a binary package of 3D Slicer. If you plan to use the Docker image for future software development, you will need a full Docker image with 3D Slicer build files, which can be obtained by:
+~~~~
+$ docker pull rosmed/docker-ubuntu-vnc-desktop-slicerros2:ismr2023
+~~~~
+
+To execute the docker image, call the following command:
+~~~~
+$ docker run -it --rm -p 6080:80 rosmed/docker-ubuntu-vnc-desktop-slicerros2-lw:ismr2023
+~~~~
+(in case of using the full Docker image, specify `rosmed/docker-ubuntu-vnc-desktop-slicerros2:ismr2023` instead).
+
+In this example, the web port on the docker container will be mapped to port 6080 on the host computer. The '--rm' option will remove the container upon termination. 
+
+
 # Build the environment
 
 

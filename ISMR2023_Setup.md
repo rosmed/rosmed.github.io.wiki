@@ -1,4 +1,5 @@
 # Download and Run the Docker image (Recommended)
+(The details of the Docker image can be found in [ISMR2023-Docker-Image-Instruction].
 
 If you run the image available in the Docker Hub, pull the image using the following command:
 ~~~~
@@ -16,6 +17,7 @@ $ docker run -it --rm -p 6080:80 rosmed/docker-ubuntu-vnc-desktop-slicerros2-lw:
 (in case of using the full Docker image, specify `rosmed/docker-ubuntu-vnc-desktop-slicerros2:ismr2023` instead).
 
 In this example, the web port on the docker container will be mapped to port 6080 on the host computer. The '--rm' option will remove the container upon termination. 
+
 
 
 # Build the environment

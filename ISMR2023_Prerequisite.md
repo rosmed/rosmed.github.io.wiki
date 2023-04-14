@@ -21,5 +21,6 @@ One of the following:
 - (optional) Navidia GeForce RTX series is preferred for AI-based segmentation
 - 16GB+ memory
 
+----
 Back to [Tutorial Home](ISMR-2023-SlicerROS2-Tutorial)
 

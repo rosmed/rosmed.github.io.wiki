@@ -9,6 +9,8 @@ Alternatively, run the launch script that comes with the Docker image:
 ~~~~
 # ./start-slicer-ros2.bash
 ~~~~
+If successful, 3D Slicer's main window should appear on the desktop. 
+
 
 # Installing the SegmentationUNet module (Intel-based machine only)
 

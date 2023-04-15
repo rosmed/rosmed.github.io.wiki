@@ -19,7 +19,6 @@ $ docker run -it --rm -p 6080:80 rosmed/docker-ubuntu-vnc-desktop-slicerros2-lw:
 In this example, the web port on the docker container will be mapped to port 6080 on the host computer. The '--rm' option will remove the container upon termination. 
 
 
-
 # Option 2: Build the environment on a Linux machine
 
 

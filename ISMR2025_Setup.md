@@ -1,4 +1,4 @@
-# Option 1: Download and Run the Docker image (Recommended) (This is a draft version -- may be outdated.)
+# Option 1: Download and Run the Docker image (Recommended) 
 (The details of the Docker image can be found in [this page](ISMR2025-Docker-Image-Instruction)).
 
 Pull the image using the following command:

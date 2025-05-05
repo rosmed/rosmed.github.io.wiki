@@ -1,7 +1,7 @@
 Multiple Docker image "snapshots" are built for the ISMR Workshop tutorial. Those snapshots are taken at each major step to build the SlicerROS2. Those steps include:
-- Base (Ubuntu 24.04, VNC, ROS Jazzy, and prerequisite libraries for 3D Slicer and ROS) ~4.86GB 
-- Slicer (Base + 3D Slicer build, and Extensions) ~20.3GB
-- SlicerROS2 (Slicer + SlicerROS2 modules) ~18.1GB
+- Base (Ubuntu 24.04, VNC, ROS Jazzy, and prerequisite libraries for 3D Slicer and ROS) ~4.3GB 
+- Slicer (Base + 3D Slicer build, and Extensions) ~19.6GB
+- SlicerROS2 (Slicer + SlicerROS2 modules) ~21.6GB
 - SlicerROS2 Lightweight (Base + 3D Slicer binary package + Extension binary package + ROS2 workspace folder) 5.03GB
 
 Each image uses the previous image as a base (e.g., SlicerROS2 uses Slicer) except for SlicerROS2 Lightweight, which uses the Base image as a base and incorporates the Slicer and Extension binary packages extracted from SlicerROS2 image. 

@@ -21,6 +21,27 @@ In this example, the HTTP port (port 80) on the docker container will be mapped 
 
 # Option 2: Build the environment on a Linux machine
 
+For the second tutorial, install the following packages:
+~~~~
+$ sudo apt-get install libxcursor-dev
+$ sudo apt-get install lib-xinerama-dev
+$ sudo apt install libasound2-dev libgl1-mesa-dev xorg-dev
+$ sudo apt-get install libusb-1.0.0-dev
+$ mkdir ambf_ws; cd ambf_ws; mkdir src; cd src;
+$ git clone https://github.com/LauraConnolly/ambf
+$ cd ambf
+$ git checkout ros2-support
+$ cd ~/ambf_ws
+$ source /opt/ros/jazzy/setup.bash
+$ colcon build
+~~~~
+
+You might have to run this build a few times so the packages build in order!
+
+Other modules to install in Slicer:
+- https://github.com/LCSR-CIIS/ambf_util_slicer_plugin
+- https://github.com/SlicerUltrasound/SlicerUltrasound/tree/main/TimeSeriesAnnotation
+
 
 
 ----
